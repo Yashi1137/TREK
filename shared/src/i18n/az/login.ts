@@ -81,5 +81,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Adi HTTP üzərindən qoşulduğunuz üçün brauzer TREK-in təhlükəsiz sessiya kukisini saxlamır — növbəti sorğu "Access token required" xətası ilə uğursuz olur. Həll: HTTPS istifadə edin və ya ev laboratoriyası üçün COOKIE_SECURE=false təyin edin.',
   'login.insecureCookie.link': 'Problemlərin həlli təlimatını aç',
+  'login.firstRun.title': 'İlk dəfə daxil olursunuz?',
+  'login.firstRun.body':
+    'TREK ilk dəfə işə düşəndə admin hesabı yaratdı. Onun şifrəsi server jurnalında bir dəfə, "First Run: Admin Account Created" başlıqlı qutuda göstərildi. İtirmisiniz? Onu serverdə sıfırlaya bilərsiniz.',
+  'login.firstRun.link': 'Admin şifrəsini necə tapmaq və ya sıfırlamaq olar',
 };
 export default login;

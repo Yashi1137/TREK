@@ -80,5 +80,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Düz HTTP ile bağlanıyorsun, bu yüzden tarayıcın TREK\'in güvenli oturum çerezini atıyor ve sonraki istek "Access token required" hatasıyla başarısız oluyor. Çözüm: HTTPS kullan ya da ev sunucusu için COOKIE_SECURE=false ayarla.',
   'login.insecureCookie.link': 'Sorun giderme kılavuzunu aç',
+  'login.firstRun.title': 'İlk kez mi giriş yapıyorsunuz?',
+  'login.firstRun.body':
+    'TREK ilk başlatıldığında bir yönetici hesabı oluşturdu. Parolası sunucu günlüğünde bir kez, "First Run: Admin Account Created" başlıklı bir kutuda gösterildi. Kaybettiniz mi? Sunucuda sıfırlayabilirsiniz.',
+  'login.firstRun.link': 'Yönetici parolasını bulma veya sıfırlama',
 };
 export default login;

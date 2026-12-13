@@ -75,5 +75,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'คุณกำลังเชื่อมต่อผ่าน HTTP ธรรมดา ดังนั้นเบราว์เซอร์ของคุณจึงทิ้งคุกกี้เซสชันที่ปลอดภัยของ TREK คำขอถัดไปล้มเหลวด้วย "ต้องใช้โทเค็นการเข้าถึง" แก้ไข: ใช้ HTTPS หรือสำหรับชุดโฮมแล็บ COOKIE_SECURE=false',
   'login.insecureCookie.link': 'เปิดคู่มือการแก้ไขปัญหา',
+  'login.firstRun.title': 'เข้าสู่ระบบครั้งแรกใช่ไหม',
+  'login.firstRun.body':
+    'TREK สร้างบัญชีผู้ดูแลระบบเมื่อเริ่มทำงานครั้งแรก รหัสผ่านถูกแสดงเพียงครั้งเดียวในบันทึกของเซิร์ฟเวอร์ ในกรอบที่มีหัวข้อ "First Run: Admin Account Created" ทำหายใช่ไหม คุณสามารถรีเซ็ตได้บนเซิร์ฟเวอร์',
+  'login.firstRun.link': 'วิธีค้นหาหรือรีเซ็ตรหัสผ่านผู้ดูแลระบบ',
 };
 export default login;

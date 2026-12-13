@@ -80,5 +80,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Te conectas por HTTP simple, así que tu navegador descarta la cookie de sesión segura de TREK y la siguiente petición falla con "Access token required". Solución: usa HTTPS o, en un servidor doméstico, define COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Abrir la guía de resolución de problemas',
+  'login.firstRun.title': '¿Es tu primer inicio de sesión?',
+  'login.firstRun.body':
+    'TREK creó una cuenta de administrador al iniciarse por primera vez. Su contraseña se mostró una sola vez en el registro del servidor, en un recuadro titulado "First Run: Admin Account Created". ¿La perdiste? Puedes restablecerla en el servidor.',
+  'login.firstRun.link': 'Cómo encontrar o restablecer la contraseña de administrador',
 };
 export default login;

@@ -1045,6 +1045,52 @@ describe('useLogin — register visibility rules', () => {
   });
 });
 
+describe('useLogin — first-run hint', () => {
+  function config(overrides: Record<string, unknown>) {
+    server.use(
+      http.get('/api/auth/app-config', () =>
+        HttpResponse.json({ ...buildAppConfig({ has_users: true }), setup_complete: false, ...overrides }),
+      ),
+    );
+  }
+
+  it('FE-LOGIN-HOOK-218: points at the first-run password while the seeded admin has not signed in', async () => {
+    config({});
+    const { result } = renderLogin();
+    await ready(result);
+    await waitFor(() => expect(result.current.showFirstRunHint).toBe(true));
+  });
+
+  it('FE-LOGIN-HOOK-219: stays hidden once setup is complete', async () => {
+    config({ setup_complete: true });
+    const { result } = renderLogin();
+    await ready(result);
+    expect(result.current.showFirstRunHint).toBe(false);
+  });
+
+  it('FE-LOGIN-HOOK-220: stays hidden on an empty install, where the page offers the admin signup instead', async () => {
+    config({ has_users: false });
+    const { result } = renderLogin();
+    await ready(result);
+    expect(result.current.showFirstRunHint).toBe(false);
+  });
+
+  it('FE-LOGIN-HOOK-221: stays hidden in demo mode', async () => {
+    config({ demo_mode: true });
+    const { result } = renderLogin();
+    await ready(result);
+    expect(result.current.showFirstRunHint).toBe(false);
+  });
+
+  it('FE-LOGIN-HOOK-222: stays hidden while registering', async () => {
+    config({});
+    const { result } = renderLogin();
+    await ready(result);
+    act(() => result.current.setMode('register'));
+    expect(result.current.showFirstRunHint).toBe(false);
+  });
+});
+
 /*
  * OIDC-only: the two ways the login page used to sign a user back in against
  * their will. Both need `password_login: false`, because that is what arms the

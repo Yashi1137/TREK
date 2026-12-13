@@ -236,7 +236,7 @@
   "pages/JourneyDetailPage.tsx": 52,
   "pages/JourneyPage.tsx": 64,
   "pages/JourneyPublicPage.tsx": 113,
-  "pages/LoginPage.tsx": 54,
+  "pages/LoginPage.tsx": 51,
   "pages/OAuthAuthorizePage.tsx": 33,
   "pages/PluginPage.tsx": 1,
   "pages/ResetPasswordPage.tsx": 23,

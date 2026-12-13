@@ -79,5 +79,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Bạn đang kết nối qua HTTP thuần, nên trình duyệt loại bỏ cookie phiên bảo mật của TREK — yêu cầu tiếp theo sẽ thất bại với "Access token required". Cách khắc phục: dùng HTTPS, hoặc với máy chủ tại nhà hãy đặt COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Mở hướng dẫn khắc phục sự cố',
+  'login.firstRun.title': 'Đăng nhập lần đầu?',
+  'login.firstRun.body':
+    'TREK đã tạo một tài khoản quản trị khi khởi động lần đầu. Mật khẩu được in một lần trong nhật ký máy chủ, trong khung có tiêu đề "First Run: Admin Account Created". Bị mất? Bạn có thể đặt lại trên máy chủ.',
+  'login.firstRun.link': 'Cách tìm hoặc đặt lại mật khẩu quản trị',
 };
 export default login;

@@ -77,5 +77,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'أنت تتصل عبر HTTP العادي، لذلك يتجاهل المتصفح ملف تعريف الارتباط الآمن للجلسة في TREK، وسيفشل الطلب التالي مع الرسالة "Access token required". الحل: استخدم HTTPS، أو اضبط COOKIE_SECURE=false في المختبر المنزلي.',
   'login.insecureCookie.link': 'افتح دليل استكشاف الأخطاء',
+  'login.firstRun.title': 'هل هذا أول تسجيل دخول؟',
+  'login.firstRun.body':
+    'أنشأ TREK حساب مسؤول عند تشغيله لأول مرة. طُبعت كلمة المرور مرة واحدة في سجل الخادم، داخل المربع "First Run: Admin Account Created" الذي يظهر عند التشغيل الأول. هل فقدتها؟ يمكنك إعادة تعيينها على الخادم.',
+  'login.firstRun.link': 'كيفية العثور على كلمة مرور المسؤول أو إعادة تعيينها',
 };
 export default login;

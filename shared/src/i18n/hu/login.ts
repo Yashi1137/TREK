@@ -80,5 +80,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Egyszerű HTTP-n csatlakozol, ezért a böngésző eldobja a TREK biztonságos munkamenet-sütijét, és a következő kérés ezzel a hibával elbukik: "Access token required". Megoldás: használj HTTPS-t, vagy otthoni labor esetén állítsd be: COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Hibaelhárítási útmutató megnyitása',
+  'login.firstRun.title': 'Először jelentkezel be?',
+  'login.firstRun.body':
+    'A TREK az első indításkor létrehozott egy rendszergazdai fiókot. A jelszava egyszer jelent meg a szerver naplójában, egy "First Run: Admin Account Created" című keretben. Elvesztetted? A szerveren visszaállíthatod.',
+  'login.firstRun.link': 'Hogyan találd meg vagy állítsd vissza a rendszergazdai jelszót',
 };
 export default login;

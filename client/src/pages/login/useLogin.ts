@@ -472,6 +472,11 @@ export function useLogin() {
 
   const showRegisterOption = (appConfig?.password_registration || !appConfig?.has_users || inviteValid) && (appConfig?.setup_complete !== false || !appConfig?.has_users)
 
+  // The seeded admin has not signed in yet: its one-time password lives only in the
+  // server log, so point at it (and at the reset) until the first sign-in completes.
+  const showFirstRunHint = !!appConfig?.has_users && appConfig.setup_complete === false
+    && !appConfig.demo_mode && mode === 'login' && !passwordChangeStep && !mfaStep
+
   // In OIDC-only mode, show a minimal page that redirects directly to the IdP
   const oidcOnly = !appConfig?.password_login && appConfig?.oidc_login && appConfig?.oidc_configured
 
@@ -483,7 +488,7 @@ export function useLogin() {
     langDropdownOpen, setLangDropdownOpen, setLanguageLocal,
     showTakeoff, mfaStep, setMfaStep, mfaToken, setMfaToken, mfaCode, setMfaCode,
     passwordChangeStep, newPassword, setNewPassword, confirmPassword, setConfirmPassword,
-    noRedirect, showRegisterOption, oidcOnly,
+    noRedirect, showRegisterOption, showFirstRunHint, oidcOnly,
     redirectScreen, configWait, idpSlow, idpName,
     handleDemoLogin, handleSubmit, handlePasskeyLogin,
     handleSsoClick,

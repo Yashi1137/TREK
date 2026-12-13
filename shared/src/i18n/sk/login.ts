@@ -79,5 +79,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Pripájate sa cez obyčajné HTTP, takže váš prehliadač zahodí zabezpečený reláčný súbor cookie TREK — ďalšia požiadavka zlyhá s „Access token required“. Riešenie: použite HTTPS, alebo pre domáce laboratórium nastavte COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Otvoriť sprievodcu riešením problémov',
+  'login.firstRun.title': 'Prihlasujete sa prvýkrát?',
+  'login.firstRun.body':
+    'TREK pri prvom spustení vytvoril účet správcu. Jeho heslo bolo raz vypísané do logu servera, v rámčeku s názvom "First Run: Admin Account Created". Stratili ste ho? Môžete ho obnoviť na serveri.',
+  'login.firstRun.link': 'Ako nájsť alebo obnoviť heslo správcu',
 };
 export default login;

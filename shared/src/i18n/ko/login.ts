@@ -76,5 +76,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     '일반 HTTP로 접속 중이라 브라우저가 TREK의 보안 세션 쿠키를 버리며, 다음 요청은 "Access token required" 오류로 실패합니다. 해결 방법: HTTPS를 사용하거나, 홈랩이라면 COOKIE_SECURE=false로 설정하세요.',
   'login.insecureCookie.link': '문제 해결 가이드 열기',
+  'login.firstRun.title': '처음 로그인하시나요?',
+  'login.firstRun.body':
+    'TREK는 처음 시작할 때 관리자 계정을 만들었습니다. 비밀번호는 서버 로그의 "First Run: Admin Account Created" 제목 상자에 한 번만 표시되었습니다. 잃어버렸나요? 서버에서 재설정할 수 있습니다.',
+  'login.firstRun.link': '관리자 비밀번호를 찾거나 재설정하는 방법',
 };
 export default login;

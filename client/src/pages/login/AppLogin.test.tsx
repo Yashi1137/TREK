@@ -63,6 +63,7 @@ function buildLogin(overrides: Partial<Login> = {}): Login {
     setConfirmPassword: vi.fn(),
     noRedirect: false,
     showRegisterOption: false,
+    showFirstRunHint: false,
     oidcOnly: false,
     redirectScreen: false,
     configWait: false,
@@ -227,5 +228,17 @@ describe('AppLogin', () => {
     const { container } = render(<AppLogin login={buildLogin({ showTakeoff: true })} />);
     expect(container.querySelector('.app-login')).toHaveClass('al-leaving');
     expect(container.querySelector('.takeoff-overlay')).not.toBeInTheDocument();
+  });
+
+  it('FE-LOGIN-APP-012: points a first-run admin at the server log and the reset guide', () => {
+    const { rerender } = render(<AppLogin login={buildLogin()} />);
+    expect(screen.queryByText('First time signing in?')).not.toBeInTheDocument();
+
+    rerender(<AppLogin login={buildLogin({ showFirstRunHint: true })} />);
+    expect(screen.getByText('First time signing in?')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'How to find or reset the admin password' })).toHaveAttribute(
+      'href',
+      expect.stringContaining('/wiki/Troubleshooting#')
+    );
   });
 });

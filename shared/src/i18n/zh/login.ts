@@ -74,5 +74,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     '你正在通过普通 HTTP 连接，浏览器会丢弃 TREK 的安全会话 Cookie，导致下一次请求报错“Access token required”。修复方式：改用 HTTPS；如果是家庭实验室环境，可设置 COOKIE_SECURE=false。',
   'login.insecureCookie.link': '打开故障排查指南',
+  'login.firstRun.title': '首次登录？',
+  'login.firstRun.body':
+    'TREK 在首次启动时创建了一个管理员账户。其密码仅在服务器日志中显示过一次，位于标题为 "First Run: Admin Account Created" 的方框中。丢失了？你可以在服务器上重置它。',
+  'login.firstRun.link': '如何找到或重置管理员密码',
 };
 export default login;

@@ -81,5 +81,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Du ansluter via vanlig HTTP, så webbläsaren kastar TREKs säkra sessionscookie och nästa anrop misslyckas med "Access token required". Lösning: använd HTTPS, eller sätt COOKIE_SECURE=false i ett hemmalabb.',
   'login.insecureCookie.link': 'Öppna felsökningsguiden',
+  'login.firstRun.title': 'Loggar du in för första gången?',
+  'login.firstRun.body':
+    'TREK skapade ett administratörskonto vid första starten. Lösenordet skrevs ut en gång i serverloggen, i en ruta med rubriken "First Run: Admin Account Created". Tappat bort det? Du kan återställa det på servern.',
+  'login.firstRun.link': 'Så hittar eller återställer du administratörslösenordet',
 };
 export default login;

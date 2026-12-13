@@ -76,6 +76,10 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'אתם מתחברים דרך HTTP רגיל, ולכן הדפדפן מוחק את עוגיית ההפעלה המאובטחת של TREK — הבקשה הבאה נכשלת עם "Access token required". פתרון: השתמשו ב-HTTPS, או ברשת ביתית הגדירו COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'פתיחת מדריך פתרון התקלות',
+  'login.firstRun.title': 'נכנסים בפעם הראשונה?',
+  'login.firstRun.body':
+    'TREK יצר חשבון מנהל כשהופעל לראשונה. הסיסמה הודפסה פעם אחת ביומן השרת, בתיבה "First Run: Admin Account Created" שמופיעה בהפעלה הראשונה. איבדתם אותה? אפשר לאפס אותה בשרת.',
+  'login.firstRun.link': 'איך למצוא או לאפס את סיסמת המנהל',
 };
 
 export default login;

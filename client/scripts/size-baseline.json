@@ -18,7 +18,7 @@
   "src/index.css": 1623,
   "src/mobile/screens/admin/MAdminPluginsPanel.tsx": 1503,
   "src/pages/JourneyDetailPage.test.tsx": 3880,
-  "src/pages/LoginPage.tsx": 1273,
+  "src/pages/LoginPage.tsx": 1249,
   "src/pages/TripPlannerPage.tsx": 1122,
   "src/pages/tripPlanner/useTripPlanner.roadtrip.test.tsx": 3518,
   "src/pages/tripPlanner/useTripPlanner.test.tsx": 3267,

@@ -79,5 +79,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Kasutad krüptimata HTTP-ühendust, mistõttu brauser hülgab TREKi turvalise seansiküpsise — järgmine päring nurjub veaga "Access token required". Lahendus: kasuta HTTPS-i või määra koduses testkeskkonnas COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Ava tõrkeotsingu juhend',
+  'login.firstRun.title': 'Logid esimest korda sisse?',
+  'login.firstRun.body':
+    'TREK lõi esimesel käivitamisel administraatori konto. Selle parool kuvati üks kord serveri logis, kastis pealkirjaga "First Run: Admin Account Created". Kaotasid selle? Saad selle serveris lähtestada.',
+  'login.firstRun.link': 'Kuidas administraatori parooli leida või lähtestada',
 };
 export default login;

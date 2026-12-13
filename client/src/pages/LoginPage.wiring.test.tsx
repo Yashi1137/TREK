@@ -74,6 +74,7 @@ function makeFixture() {
     setConfirmPassword: vi.fn(),
     noRedirect: false,
     showRegisterOption: true,
+    showFirstRunHint: false,
     oidcOnly: false,
     handleDemoLogin: vi.fn(async () => {}),
     handleSubmit: vi.fn(async (_e: React.FormEvent<HTMLFormElement>) => {}),
@@ -535,5 +536,19 @@ describe('LoginPage — alternative sign-in buttons', () => {
     renderPage();
 
     expect(screen.queryByRole('button', { name: /^register$/i })).toBeNull();
+  });
+
+  it('FE-LOGIN-WIRE-035: shows the first-run hint with its guide link only when the hook asks for it', () => {
+    const { unmount } = renderPage();
+    expect(screen.queryByText('First time signing in?')).toBeNull();
+    unmount();
+
+    fixture.showFirstRunHint = true;
+    renderPage();
+    expect(screen.getByRole('note')).toHaveTextContent('First time signing in?');
+    expect(screen.getByRole('link', { name: /find or reset the admin password/i })).toHaveAttribute(
+      'href',
+      expect.stringContaining('/wiki/Troubleshooting#'),
+    );
   });
 });

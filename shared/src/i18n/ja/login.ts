@@ -79,5 +79,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     '暗号化されていない HTTP で接続しているため、ブラウザーが TREK のセキュアなセッション Cookie を破棄し、次のリクエストが「Access token required」で失敗します。対処法: HTTPS を使うか、ホームラボなら COOKIE_SECURE=false を設定してください。',
   'login.insecureCookie.link': 'トラブルシューティングガイドを開く',
+  'login.firstRun.title': '初めてのサインインですか？',
+  'login.firstRun.body':
+    'TREK は初回起動時に管理者アカウントを作成しました。パスワードはサーバーログに一度だけ、"First Run: Admin Account Created" という見出しの枠内に表示されています。紛失した場合は、サーバー上でリセットできます。',
+  'login.firstRun.link': '管理者パスワードの確認・リセット方法',
 };
 export default login;

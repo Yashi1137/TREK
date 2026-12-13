@@ -3,6 +3,7 @@ import ToggleSwitch from '../../components/Settings/ToggleSwitch';
 import PasswordChecklist from '../../components/shared/PasswordChecklist';
 import { useTranslation } from '../../i18n';
 import { AppAuthScreen, Field, Notice } from './AppAuthScreen';
+import { FIRST_RUN_HELP_URL, TROUBLESHOOTING_URL } from './LoginNotice';
 import { heading as headingOf, oidcLoginHref, oidcOnlyHref, submitLabel, type LoginStep } from './loginModel';
 import { mfaCodeInputProps } from './mfaCodeInput';
 import { IDP_LOGIN_URL, type useLogin } from './useLogin';
@@ -112,12 +113,22 @@ function Notices({ login }: { login: Login }) {
   return (
     <>
       {login.error && <Notice>{login.error}</Notice>}
+      {login.showFirstRunHint && (
+        <Notice tone="warn">
+          <b>{t('login.firstRun.title')}</b>
+          {t('login.firstRun.body')}
+          <br />
+          <a href={FIRST_RUN_HELP_URL} target="_blank" rel="noopener noreferrer">
+            {t('login.firstRun.link')}
+          </a>
+        </Notice>
+      )}
       {login.insecureCookie && !login.appConfig?.managed && (
         <Notice tone="warn">
           <b>{t('login.insecureCookie.title')}</b>
           {t('login.insecureCookie.body')}
           <br />
-          <a href="https://github.com/liketrek/TREK/wiki/Troubleshooting" target="_blank" rel="noopener noreferrer">
+          <a href={TROUBLESHOOTING_URL} target="_blank" rel="noopener noreferrer">
             {t('login.insecureCookie.link')}
           </a>
         </Notice>

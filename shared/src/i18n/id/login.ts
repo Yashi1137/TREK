@@ -77,5 +77,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Kamu terhubung lewat HTTP biasa, sehingga browser membuang cookie sesi aman milik TREK, dan permintaan berikutnya gagal dengan "Access token required". Solusi: gunakan HTTPS, atau untuk home-lab setel COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Buka panduan pemecahan masalah',
+  'login.firstRun.title': 'Pertama kali masuk?',
+  'login.firstRun.body':
+    'TREK membuat akun admin saat pertama kali dijalankan. Kata sandinya ditampilkan sekali di log server, dalam kotak berjudul "First Run: Admin Account Created". Hilang? Anda dapat mengatur ulang di server.',
+  'login.firstRun.link': 'Cara menemukan atau mengatur ulang kata sandi admin',
 };
 export default login;

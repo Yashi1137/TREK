@@ -79,5 +79,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Je verbindt via gewoon HTTP, dus je browser weigert de beveiligde sessiecookie van TREK. Het volgende verzoek mislukt dan met "Access token required". Oplossing: gebruik HTTPS, of zet voor een homelab COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Open de gids voor probleemoplossing',
+  'login.firstRun.title': 'Eerste keer inloggen?',
+  'login.firstRun.body':
+    'TREK heeft bij de eerste start een beheerdersaccount aangemaakt. Het wachtwoord is één keer in het serverlogboek getoond, in een kader met de titel "First Run: Admin Account Created". Kwijt? Je kunt het op de server opnieuw instellen.',
+  'login.firstRun.link': 'Zo vind of reset je het beheerderswachtwoord',
 };
 export default login;
