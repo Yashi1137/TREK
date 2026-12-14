@@ -29,6 +29,9 @@ let toastIdCounter = 0;
 export function useToastQueue({ exitMs, restorePrevious }: ToastQueueOptions) {
   const [toasts, setToasts] = useState<QueuedToast[]>([]);
   const timersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+  // The toasts on screen by type and message: a repeat of one still showing (say four
+  // requests failing at once) is folded into it instead of stacking a copy.
+  const liveRef = useRef(new Map<string, number>());
 
   useEffect(() => {
     const timers = timersRef.current;
@@ -37,6 +40,7 @@ export function useToastQueue({ exitMs, restorePrevious }: ToastQueueOptions) {
 
   const dismissToast = useCallback(
     (id: number) => {
+      for (const [key, liveId] of liveRef.current) if (liveId === id) liveRef.current.delete(key);
       setToasts((prev) => prev.map((t) => (t.id === id ? { ...t, removing: true } : t)));
       const t = setTimeout(() => {
         setToasts((prev) => prev.filter((t) => t.id !== id));
@@ -48,7 +52,11 @@ export function useToastQueue({ exitMs, restorePrevious }: ToastQueueOptions) {
 
   const addToast = useCallback(
     (message: string, type: ToastType = 'info', duration: number = 3000) => {
+      const key = `${type}\n${message}`;
+      const showing = liveRef.current.get(key);
+      if (showing !== undefined) return showing;
       const id = ++toastIdCounter;
+      liveRef.current.set(key, id);
       setToasts((prev) => [...prev, { id, message, type, duration, removing: false }]);
       toastHaptic(type);
 
@@ -71,5 +79,5 @@ export function useToastQueue({ exitMs, restorePrevious }: ToastQueueOptions) {
     };
   }, [addToast, restorePrevious]);
 
-  return { toasts, dismissToast };
+  return { toasts, dismissToast, addToast };
 }

@@ -1,4 +1,4 @@
-// FE-COMP-TOASTQUEUE-001 to -006: the toast queue both toast presenters share.
+// FE-COMP-TOASTQUEUE-001 to -008: the toast queue both toast presenters share.
 import { act, renderHook } from '@testing-library/react';
 
 import { useToastQueue } from './useToastQueue';
@@ -82,5 +82,33 @@ describe('useToastQueue', () => {
     unmount();
     expect(clear.mock.calls.length - before).toBe(2);
     clear.mockRestore();
+  });
+});
+
+describe('useToastQueue repeats', () => {
+  it('FE-COMP-TOASTQUEUE-007: a repeat of a toast still showing is folded into it', () => {
+    const { result } = renderHook(() => useToastQueue({ exitMs: 200, restorePrevious: false }));
+    let ids: number[] = [];
+    act(() => {
+      ids = [1, 2, 3, 4].map(() => result.current.addToast('Failed to load admin data', 'error', 1000));
+    });
+    expect(new Set(ids).size).toBe(1);
+    expect(result.current.toasts).toHaveLength(1);
+  });
+
+  it('FE-COMP-TOASTQUEUE-008: the same text with another type, or after the first is dismissed, shows again', () => {
+    const { result } = renderHook(() => useToastQueue({ exitMs: 200, restorePrevious: false }));
+    act(() => {
+      result.current.addToast('Saved', 'success', 1000);
+      result.current.addToast('Saved', 'info', 1000);
+    });
+    expect(result.current.toasts).toHaveLength(2);
+    act(() => {
+      vi.advanceTimersByTime(1000);
+    });
+    act(() => {
+      result.current.addToast('Saved', 'success', 1000);
+    });
+    expect(result.current.toasts.filter((t) => !t.removing)).toHaveLength(1);
   });
 });
