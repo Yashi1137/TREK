@@ -199,3 +199,21 @@ describe('the TREK services switches in the templates', () => {
     expect(helmConfigMap).not.toContain(name);
   });
 });
+
+describe('a copied .env.example keeps password login working', () => {
+  // Copying the template as-is once switched password login off (OIDC_ONLY=true)
+  // and pointed SSO at a placeholder issuer, so a first-time setup could not sign in.
+  const active = envExample
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith('#'))
+    .map((l) => l.split('=')[0]);
+
+  it('sets no OIDC variable', () => {
+    expect(active.filter((name) => name.startsWith('OIDC_'))).toEqual([]);
+  });
+
+  it('does not force secure cookies on a plain-HTTP dev setup', () => {
+    expect(active).not.toContain('COOKIE_SECURE');
+  });
+});
