@@ -26,7 +26,7 @@
     "react-hooks/void-use-memo": 1,
     "@typescript-eslint/no-unused-expressions": 2,
     "react-hooks/purity": 1,
-    "preserve-caught-error": 53,
+    "preserve-caught-error": 49,
     "no-useless-escape": 1
   },
   "suppressed": {

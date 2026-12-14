@@ -27,6 +27,15 @@ export class RateLimitService {
     return this.store.release(bucket, key, windowMs, now);
   }
 
+  /**
+   * Whole seconds until `key` may try again in `bucket`, for the Retry-After a
+   * refusal carries. At least 1, so a refusal never tells the client "now".
+   */
+  async retryAfterSeconds(bucket: string, key: string, windowMs: number, now: number): Promise<number> {
+    const ms = await this.store.retryAfterMs(bucket, key, windowMs, now);
+    return Math.max(1, Math.ceil(ms / 1000));
+  }
+
   /** Test helper: clear a bucket (mirrors the legacy exported maps used for resets). */
   reset(bucket?: string): Promise<void> {
     return this.store.reset(bucket);

@@ -80,5 +80,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Egyszerű HTTP-n csatlakozol, ezért a böngésző eldobja a TREK biztonságos munkamenet-sütijét, és a következő kérés ezzel a hibával elbukik: "Access token required". Megoldás: használj HTTPS-t, vagy otthoni labor esetén állítsd be: COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Hibaelhárítási útmutató megnyitása',
+  'login.tooManyAttempts': 'Túl sok bejelentkezési kísérlet. Próbáld újra {count} perc múlva.',
+  'login.tooManyAttempts.one': 'Túl sok bejelentkezési kísérlet. Próbáld újra {count} perc múlva.',
 };
 export default login;

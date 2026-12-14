@@ -284,7 +284,8 @@ export const useAuthStore = create<AuthState>()(
     } catch (err: unknown) {
       const error = getApiErrorMessage(err, 'Login failed')
       set({ isLoading: false, error })
-      throw new Error(error)
+      // The refusal rides along as `cause`, so the caller can still read its status (a 429's wait).
+      throw Object.assign(new Error(error), { cause: err })
     }
   },
 
@@ -311,7 +312,8 @@ export const useAuthStore = create<AuthState>()(
     } catch (err: unknown) {
       const error = getApiErrorMessage(err, 'Verification failed')
       set({ isLoading: false, error })
-      throw new Error(error)
+      // The refusal rides along as `cause`, so the caller can still read its status (a 429's wait).
+      throw Object.assign(new Error(error), { cause: err })
     }
   },
 
@@ -336,7 +338,8 @@ export const useAuthStore = create<AuthState>()(
     } catch (err: unknown) {
       const error = getApiErrorMessage(err, 'Registration failed')
       set({ isLoading: false, error })
-      throw new Error(error)
+      // The refusal rides along as `cause`, so the caller can still read its status (a 429's wait).
+      throw Object.assign(new Error(error), { cause: err })
     }
   },
 
@@ -506,7 +509,8 @@ export const useAuthStore = create<AuthState>()(
     } catch (err: unknown) {
       const error = getApiErrorMessage(err, 'Demo login failed')
       set({ isLoading: false, error })
-      throw new Error(error)
+      // The refusal rides along as `cause`, so the caller can still read its status (a 429's wait).
+      throw Object.assign(new Error(error), { cause: err })
     }
   },
   }),

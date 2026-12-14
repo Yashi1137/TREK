@@ -86,6 +86,9 @@ async function ready(result: { current: ReturnType<typeof useLogin> }) {
   await waitFor(() => expect(result.current.appConfig).not.toBeNull());
 }
 
+/** The store's own login, before the mocks replace it: for the cases that need its rethrow. */
+const realLogin = useAuthStore.getState().login;
+
 beforeEach(() => {
   resetAllStores();
   mockNavigate.mockClear();
@@ -843,6 +846,29 @@ describe('useLogin — password submit', () => {
     });
 
     expect(result.current.error).toBe('Login failed. Please check your credentials.');
+  });
+
+  it('FE-LOGIN-HOOK-223: after too many attempts says how many minutes to wait', async () => {
+    server.use(
+      http.post('/api/auth/login', () =>
+        HttpResponse.json(
+          { error: 'Too many attempts. Please try again later.', retry_after_seconds: 690 },
+          { status: 429, headers: { 'Retry-After': '690' } },
+        ),
+      ),
+    );
+    // The real store, so the refusal passes through its rethrow as it does in the app.
+    useAuthStore.setState({ login: realLogin });
+
+    const { result } = renderLogin();
+    await ready(result);
+
+    await act(async () => {
+      await result.current.handleSubmit(formEvent());
+    });
+
+    expect(result.current.error).toBe('Too many sign-in attempts. Please try again in 12 minutes.');
+    expect(result.current.isLoading).toBe(false);
   });
 });
 

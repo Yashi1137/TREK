@@ -124,6 +124,17 @@ describe('RateLimitService', () => {
     await s.reset(); // everything
     expect(await s.check('mfa', 'ip', 1, 1000, 0)).toBe(true);
   });
+
+  it('retryAfterSeconds counts down to the end of the window, never below 1', async () => {
+    const s = rl();
+    expect(await s.retryAfterSeconds('login', 'ip', 60_000, 0)).toBe(1); // no window running
+    await s.check('login', 'ip', 1, 60_000, 0);
+    expect(await s.retryAfterSeconds('login', 'ip', 60_000, 0)).toBe(60);
+    expect(await s.retryAfterSeconds('login', 'ip', 60_000, 45_500)).toBe(15); // 14.5 s rounds up
+    expect(await s.retryAfterSeconds('login', 'ip', 60_000, 59_999)).toBe(1);
+    expect(await s.retryAfterSeconds('login', 'ip', 60_000, 60_000)).toBe(1); // window over
+    expect(await s.retryAfterSeconds('mfa', 'ip', 60_000, 0)).toBe(1); // other bucket untouched
+  });
 });
 
 describe('AuthPublicController', () => {
@@ -331,7 +342,7 @@ describe('AuthPublicController', () => {
     const c = apc(asvc({ resetPassword: vi.fn() } as Partial<AuthService>), s);
     expect(await thrownAsync(() => c.resetPassword(anyBody(), req))).toEqual({
       status: 429,
-      body: { error: 'Too many attempts. Please try again later.' },
+      body: { error: 'Too many attempts. Please try again later.', retry_after_seconds: 900 },
     });
   });
 
@@ -353,11 +364,11 @@ describe('AuthPublicController', () => {
     const c = apc(asvc({ registerUser: vi.fn(), validateInviteToken: vi.fn() } as Partial<AuthService>), s);
     expect(await thrownAsync(() => c.register(anyBody(), req, res))).toEqual({
       status: 429,
-      body: { error: 'Too many attempts. Please try again later.' },
+      body: { error: 'Too many attempts. Please try again later.', retry_after_seconds: 900 },
     });
     expect(await thrownAsync(() => c.invite('t', req))).toEqual({
       status: 429,
-      body: { error: 'Too many attempts. Please try again later.' },
+      body: { error: 'Too many attempts. Please try again later.', retry_after_seconds: 900 },
     });
   });
 

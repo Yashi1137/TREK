@@ -76,6 +76,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'אתם מתחברים דרך HTTP רגיל, ולכן הדפדפן מוחק את עוגיית ההפעלה המאובטחת של TREK — הבקשה הבאה נכשלת עם "Access token required". פתרון: השתמשו ב-HTTPS, או ברשת ביתית הגדירו COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'פתיחת מדריך פתרון התקלות',
+  'login.tooManyAttempts': 'יותר מדי ניסיונות התחברות. נסו שוב בעוד {count} דקות.',
+  'login.tooManyAttempts.one': 'יותר מדי ניסיונות התחברות. נסו שוב בעוד דקה אחת.',
+  'login.tooManyAttempts.two': 'יותר מדי ניסיונות התחברות. נסו שוב בעוד שתי דקות.',
 };
 
 export default login;

@@ -82,5 +82,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Συνδέεστε μέσω απλού HTTP, γι\' αυτό ο browser απορρίπτει το ασφαλές cookie συνεδρίας του TREK και το επόμενο αίτημα αποτυγχάνει με το μήνυμα "Access token required". Λύση: χρησιμοποιήστε HTTPS ή, για home-lab, ορίστε COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Άνοιγμα του οδηγού αντιμετώπισης προβλημάτων',
+  'login.tooManyAttempts': 'Πάρα πολλές προσπάθειες σύνδεσης. Δοκιμάστε ξανά σε {count} λεπτά.',
+  'login.tooManyAttempts.one': 'Πάρα πολλές προσπάθειες σύνδεσης. Δοκιμάστε ξανά σε {count} λεπτό.',
 };
 export default login;

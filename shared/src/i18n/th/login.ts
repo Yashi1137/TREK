@@ -75,5 +75,6 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'คุณกำลังเชื่อมต่อผ่าน HTTP ธรรมดา ดังนั้นเบราว์เซอร์ของคุณจึงทิ้งคุกกี้เซสชันที่ปลอดภัยของ TREK คำขอถัดไปล้มเหลวด้วย "ต้องใช้โทเค็นการเข้าถึง" แก้ไข: ใช้ HTTPS หรือสำหรับชุดโฮมแล็บ COOKIE_SECURE=false',
   'login.insecureCookie.link': 'เปิดคู่มือการแก้ไขปัญหา',
+  'login.tooManyAttempts': 'พยายามเข้าสู่ระบบหลายครั้งเกินไป โปรดลองอีกครั้งใน {count} นาที',
 };
 export default login;

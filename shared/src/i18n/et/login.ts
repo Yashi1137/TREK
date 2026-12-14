@@ -79,5 +79,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Kasutad krüptimata HTTP-ühendust, mistõttu brauser hülgab TREKi turvalise seansiküpsise — järgmine päring nurjub veaga "Access token required". Lahendus: kasuta HTTPS-i või määra koduses testkeskkonnas COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Ava tõrkeotsingu juhend',
+  'login.tooManyAttempts': 'Liiga palju sisselogimiskatseid. Proovi uuesti {count} minuti pärast.',
+  'login.tooManyAttempts.one': 'Liiga palju sisselogimiskatseid. Proovi uuesti {count} minuti pärast.',
 };
 export default login;

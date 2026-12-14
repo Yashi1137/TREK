@@ -202,6 +202,26 @@ describe('Auth e2e (real auth guard + real service + real cookie service + temp 
     expect(await auditRows('user.login_failed')).toBe(before + 1);
   }, 10000);
 
+  it('POST /login past the per-ip limit answers 429 with how long to wait, in the body and Retry-After', async () => {
+    await resetRateLimits(app);
+    const attempt = () =>
+      request(server).post('/api/auth/login').send({ email: userEmail, password: 'wrong-password' });
+    const first = await Promise.all(Array.from({ length: 10 }, () => attempt()));
+    for (const r of first) expect(r.status).toBe(401);
+
+    const res = await attempt();
+    expect(res.status).toBe(429);
+    expect(res.body).toEqual({
+      error: 'Too many attempts. Please try again later.',
+      retry_after_seconds: expect.any(Number),
+    });
+    // The 15-minute window opened by the first attempt a few seconds ago.
+    expect(res.body.retry_after_seconds).toBeGreaterThan(14 * 60);
+    expect(res.body.retry_after_seconds).toBeLessThanOrEqual(15 * 60);
+    expect(res.headers['retry-after']).toBe(String(res.body.retry_after_seconds));
+    await resetRateLimits(app); // the later login cases share this bucket
+  }, 30000);
+
   it('POST /login with remember_me sets a persistent cookie (Max-Age present)', async () => {
     const res = await request(server)
       .post('/api/auth/login')

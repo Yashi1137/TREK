@@ -80,5 +80,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Düz HTTP ile bağlanıyorsun, bu yüzden tarayıcın TREK\'in güvenli oturum çerezini atıyor ve sonraki istek "Access token required" hatasıyla başarısız oluyor. Çözüm: HTTPS kullan ya da ev sunucusu için COOKIE_SECURE=false ayarla.',
   'login.insecureCookie.link': 'Sorun giderme kılavuzunu aç',
+  'login.tooManyAttempts': 'Çok fazla giriş denemesi. Lütfen {count} dakika sonra tekrar deneyin.',
+  'login.tooManyAttempts.one': 'Çok fazla giriş denemesi. Lütfen {count} dakika sonra tekrar deneyin.',
 };
 export default login;

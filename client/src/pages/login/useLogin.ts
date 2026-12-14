@@ -7,6 +7,7 @@ import { startAuthentication } from '@simplewebauthn/browser'
 import { clearSignedOut, wasSignedOut } from '../../utils/signedOut'
 import { authApi, configApi } from '../../api/client'
 import { getApiErrorMessage } from '../../types'
+import { signInErrorMessage } from './loginModel'
 import { START_DESTINATION_ROUTE } from '../../utils/startDestination'
 import { passwordErrorKey } from '../../utils/passwordError'
 import { handOverToApp } from '../../native/appBoot'
@@ -398,7 +399,7 @@ export function useLogin() {
         setIsLoading(false)
         return
       }
-      setError(getApiErrorMessage(err, t('login.passkey.failed')))
+      setError(signInErrorMessage(err, (e) => getApiErrorMessage(e, t('login.passkey.failed')), t))
       setIsLoading(false)
     }
   }
@@ -465,7 +466,7 @@ export function useLogin() {
       }
       takeOff()
     } catch (err: unknown) {
-      setError(getApiErrorMessage(err, t('login.error')))
+      setError(signInErrorMessage(err, (e) => getApiErrorMessage(e, t('login.error')), t))
       setIsLoading(false)
     }
   }

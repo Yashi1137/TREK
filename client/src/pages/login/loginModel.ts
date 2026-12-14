@@ -59,3 +59,28 @@ export function oidcLoginHref(inviteToken: string, mode: LoginMode, rememberMe: 
 export function oidcOnlyHref(inviteToken: string): string {
   return `/api/auth/oidc/login${inviteToken ? '?invite=' + encodeURIComponent(inviteToken) + '&' : '?'}remember=1`;
 }
+
+/**
+ * The minutes a 429 refusal asks the client to wait (its `retry_after_seconds`,
+ * rounded up, at least 1); null for any other failure or a 429 that names none.
+ */
+export function retryAfterMinutes(err: unknown): number | null {
+  // The auth store rethrows a refusal as a plain Error carrying it as `cause`.
+  const refusal = (err as { cause?: unknown } | null)?.cause ?? err;
+  const response = (refusal as { response?: { status?: unknown; data?: { retry_after_seconds?: unknown } } } | null)
+    ?.response;
+  if (response?.status !== 429) return null;
+  const seconds = response.data?.retry_after_seconds;
+  if (typeof seconds !== 'number' || !Number.isFinite(seconds) || seconds <= 0) return null;
+  return Math.ceil(seconds / 60);
+}
+
+/** What a failed sign-in says: how long to wait after too many attempts, else `fallback`. */
+export function signInErrorMessage(
+  err: unknown,
+  fallback: (err: unknown) => string,
+  t: (key: string, params: { count: number }) => string
+): string {
+  const minutes = retryAfterMinutes(err);
+  return minutes === null ? fallback(err) : t('login.tooManyAttempts', { count: minutes });
+}

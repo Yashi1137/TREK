@@ -80,5 +80,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Te conectas por HTTP simple, así que tu navegador descarta la cookie de sesión segura de TREK y la siguiente petición falla con "Access token required". Solución: usa HTTPS o, en un servidor doméstico, define COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Abrir la guía de resolución de problemas',
+  'login.tooManyAttempts': 'Demasiados intentos de inicio de sesión. Vuelve a intentarlo dentro de {count} minutos.',
+  'login.tooManyAttempts.one': 'Demasiados intentos de inicio de sesión. Vuelve a intentarlo dentro de {count} minuto.',
 };
 export default login;

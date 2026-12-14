@@ -79,5 +79,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Ти підключаєшся через звичайний HTTP, тому браузер відкидає захищений сеансовий cookie TREK, і наступний запит завершується помилкою «Access token required». Рішення: використай HTTPS або, для домашньої лабораторії, встанови COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Відкрити посібник з усунення несправностей',
+  'login.tooManyAttempts': 'Забагато спроб входу. Спробуйте ще раз через {count} хвилини.',
+  'login.tooManyAttempts.one': 'Забагато спроб входу. Спробуйте ще раз через {count} хвилину.',
+  'login.tooManyAttempts.few': 'Забагато спроб входу. Спробуйте ще раз через {count} хвилини.',
+  'login.tooManyAttempts.many': 'Забагато спроб входу. Спробуйте ще раз через {count} хвилин.',
 };
 export default login;

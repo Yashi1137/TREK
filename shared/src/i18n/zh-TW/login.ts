@@ -74,5 +74,6 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     '你目前使用純 HTTP 連線，瀏覽器會丟棄 TREK 的安全工作階段 Cookie，下一個請求會失敗並顯示「Access token required」。解決方式：改用 HTTPS，或在家用環境中設定 COOKIE_SECURE=false。',
   'login.insecureCookie.link': '開啟疑難排解指南',
+  'login.tooManyAttempts': '登入嘗試次數過多。請在 {count} 分鐘後再試一次。',
 };
 export default login;

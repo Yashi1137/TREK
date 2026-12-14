@@ -8,6 +8,7 @@ import { Public } from '../auth-core/public.decorator';
 import { willDropSecureCookie } from '../common/cookie';
 import { catchDomainError, DomainError } from '../common/domain-error';
 import { RateLimitService } from '../common/rate-limit.service';
+import { tooManyAttemptsBody } from '../common/too-many-attempts';
 import { SessionsService, sessionClientFrom } from '../sessions/sessions.service';
 import { RegisterDto, LoginDto, ForgotPasswordDto, ResetPasswordDto, MfaVerifyLoginDto } from './auth.dto';
 import { AuthService } from './auth.service';
@@ -45,8 +46,10 @@ export class AuthPublicController {
   ) {}
 
   private async limit(bucket: string, req: Request, max: number): Promise<void> {
-    if (!(await this.rl.check(bucket, req.ip || 'unknown', max, WINDOW, Date.now()))) {
-      throw new HttpException({ error: 'Too many attempts. Please try again later.' }, 429);
+    const key = req.ip || 'unknown';
+    if (!(await this.rl.check(bucket, key, max, WINDOW, Date.now()))) {
+      const wait = await this.rl.retryAfterSeconds(bucket, key, WINDOW, Date.now());
+      throw new HttpException(tooManyAttemptsBody(req, wait), 429);
     }
   }
 

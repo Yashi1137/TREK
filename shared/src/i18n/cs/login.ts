@@ -78,5 +78,8 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Připojujete se přes nešifrované HTTP, takže prohlížeč zahazuje zabezpečenou relační cookie TREK a další požadavek selže s chybou "Access token required". Řešení: použijte HTTPS, nebo v domácí síti nastavte COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Otevřít průvodce řešením potíží',
+  'login.tooManyAttempts': 'Příliš mnoho pokusů o přihlášení. Zkuste to znovu za {count} minut.',
+  'login.tooManyAttempts.one': 'Příliš mnoho pokusů o přihlášení. Zkuste to znovu za {count} minutu.',
+  'login.tooManyAttempts.few': 'Příliš mnoho pokusů o přihlášení. Zkuste to znovu za {count} minuty.',
 };
 export default login;

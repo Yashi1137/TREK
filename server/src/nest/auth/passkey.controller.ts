@@ -7,6 +7,7 @@ import { MfaExempt } from '../auth-core/mfa-policy.guard';
 import { setAuthCookie } from '../common/cookie';
 import { DEMO_ACCOUNT_REFUSAL, refuseForDemoAccount } from '../common/demo-write';
 import { RateLimitService } from '../common/rate-limit.service';
+import { tooManyAttemptsBody } from '../common/too-many-attempts';
 import { sessionClientFrom } from '../sessions/sessions.service';
 import {
   PasskeyRegisterOptionsDto,
@@ -59,8 +60,10 @@ export class PasskeyController {
   ) {}
 
   private async limit(bucket: string, req: Request, max: number): Promise<void> {
-    if (!(await this.rl.check(bucket, req.ip || 'unknown', max, WINDOW, Date.now()))) {
-      throw new HttpException({ error: 'Too many attempts. Please try again later.' }, 429);
+    const key = req.ip || 'unknown';
+    if (!(await this.rl.check(bucket, key, max, WINDOW, Date.now()))) {
+      const wait = await this.rl.retryAfterSeconds(bucket, key, WINDOW, Date.now());
+      throw new HttpException(tooManyAttemptsBody(req, wait), 429);
     }
   }
 

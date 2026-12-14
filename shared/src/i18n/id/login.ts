@@ -77,5 +77,6 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Kamu terhubung lewat HTTP biasa, sehingga browser membuang cookie sesi aman milik TREK, dan permintaan berikutnya gagal dengan "Access token required". Solusi: gunakan HTTPS, atau untuk home-lab setel COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Buka panduan pemecahan masalah',
+  'login.tooManyAttempts': 'Terlalu banyak percobaan masuk. Coba lagi dalam {count} menit.',
 };
 export default login;

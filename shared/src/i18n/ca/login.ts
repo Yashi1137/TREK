@@ -82,5 +82,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'T\'estàs connectant mitjançant HTTP ordinari, de manera que el teu navegador rebutja la galeta de sessió segura de TREK — la següent petició fallarà amb "Access token required". Solució: utilitza HTTPS, o per a entorns locals (home-lab) defineix COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Obre la guia de resolució de problemes',
+  'login.tooManyAttempts': "Massa intents d'inici de sessió. Torna-ho a provar d'aquí a {count} minuts.",
+  'login.tooManyAttempts.one': "Massa intents d'inici de sessió. Torna-ho a provar d'aquí a {count} minut.",
 };
 export default login;

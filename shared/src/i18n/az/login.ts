@@ -81,5 +81,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Adi HTTP üzərindən qoşulduğunuz üçün brauzer TREK-in təhlükəsiz sessiya kukisini saxlamır — növbəti sorğu "Access token required" xətası ilə uğursuz olur. Həll: HTTPS istifadə edin və ya ev laboratoriyası üçün COOKIE_SECURE=false təyin edin.',
   'login.insecureCookie.link': 'Problemlərin həlli təlimatını aç',
+  'login.tooManyAttempts': 'Həddən artıq giriş cəhdi. {count} dəqiqədən sonra yenidən cəhd edin.',
+  'login.tooManyAttempts.one': 'Həddən artıq giriş cəhdi. {count} dəqiqədən sonra yenidən cəhd edin.',
 };
 export default login;

@@ -1,6 +1,14 @@
-// FE-LOGIN-MODEL-001 to FE-LOGIN-MODEL-004
+// FE-LOGIN-MODEL-001 to FE-LOGIN-MODEL-006
 import { describe, expect, it } from 'vitest';
-import { heading, oidcLoginHref, oidcOnlyHref, submitLabel, type LoginStep } from './loginModel';
+import {
+  heading,
+  oidcLoginHref,
+  oidcOnlyHref,
+  retryAfterMinutes,
+  signInErrorMessage,
+  submitLabel,
+  type LoginStep,
+} from './loginModel';
 
 /** Returns the key itself, so the assertions read the keys. */
 const t = (key: string) => key;
@@ -42,5 +50,35 @@ describe('loginModel', () => {
   it('FE-LOGIN-MODEL-004: always asks for the remembered session on an OIDC-only install', () => {
     expect(oidcOnlyHref('')).toBe('/api/auth/oidc/login?remember=1');
     expect(oidcOnlyHref('tok')).toBe('/api/auth/oidc/login?invite=tok&remember=1');
+  });
+});
+
+describe('the wait after too many attempts', () => {
+  const refusal = (status: number, data: unknown) => ({ response: { status, data } });
+
+  it("FE-LOGIN-MODEL-005: reads a 429's wait in whole minutes, also through the store's wrapping Error", () => {
+    expect(retryAfterMinutes(refusal(429, { retry_after_seconds: 720 }))).toBe(12);
+    expect(retryAfterMinutes(refusal(429, { retry_after_seconds: 61 }))).toBe(2);
+    expect(retryAfterMinutes(refusal(429, { retry_after_seconds: 1 }))).toBe(1);
+    const wrapped = Object.assign(new Error('Too many attempts.'), {
+      cause: refusal(429, { retry_after_seconds: 300 }),
+    });
+    expect(retryAfterMinutes(wrapped)).toBe(5);
+
+    expect(retryAfterMinutes(refusal(401, { retry_after_seconds: 720 }))).toBeNull();
+    expect(retryAfterMinutes(refusal(429, { error: 'Too many attempts.' }))).toBeNull();
+    expect(retryAfterMinutes(refusal(429, { retry_after_seconds: '720' }))).toBeNull();
+    expect(retryAfterMinutes(refusal(429, { retry_after_seconds: 0 }))).toBeNull();
+    expect(retryAfterMinutes(new Error('offline'))).toBeNull();
+    expect(retryAfterMinutes(null)).toBeNull();
+  });
+
+  it('FE-LOGIN-MODEL-006: says how long to wait, else falls back to the usual message', () => {
+    const tc = (key: string, params: { count: number }) => `${key}:${params.count}`;
+    const fallback = () => 'fallback';
+    expect(signInErrorMessage(refusal(429, { retry_after_seconds: 900 }), fallback, tc)).toBe(
+      'login.tooManyAttempts:15'
+    );
+    expect(signInErrorMessage(refusal(401, {}), fallback, tc)).toBe('fallback');
   });
 });

@@ -81,5 +81,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Du ansluter via vanlig HTTP, så webbläsaren kastar TREKs säkra sessionscookie och nästa anrop misslyckas med "Access token required". Lösning: använd HTTPS, eller sätt COOKIE_SECURE=false i ett hemmalabb.',
   'login.insecureCookie.link': 'Öppna felsökningsguiden',
+  'login.tooManyAttempts': 'För många inloggningsförsök. Försök igen om {count} minuter.',
+  'login.tooManyAttempts.one': 'För många inloggningsförsök. Försök igen om {count} minut.',
 };
 export default login;

@@ -77,5 +77,11 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'أنت تتصل عبر HTTP العادي، لذلك يتجاهل المتصفح ملف تعريف الارتباط الآمن للجلسة في TREK، وسيفشل الطلب التالي مع الرسالة "Access token required". الحل: استخدم HTTPS، أو اضبط COOKIE_SECURE=false في المختبر المنزلي.',
   'login.insecureCookie.link': 'افتح دليل استكشاف الأخطاء',
+  'login.tooManyAttempts': 'محاولات تسجيل دخول كثيرة جدًا. يُرجى المحاولة مرة أخرى بعد {count} دقيقة.',
+  'login.tooManyAttempts.zero': 'محاولات تسجيل دخول كثيرة جدًا. يُرجى المحاولة مرة أخرى بعد {count} دقيقة.',
+  'login.tooManyAttempts.one': 'محاولات تسجيل دخول كثيرة جدًا. يُرجى المحاولة مرة أخرى بعد دقيقة واحدة.',
+  'login.tooManyAttempts.two': 'محاولات تسجيل دخول كثيرة جدًا. يُرجى المحاولة مرة أخرى بعد دقيقتين.',
+  'login.tooManyAttempts.few': 'محاولات تسجيل دخول كثيرة جدًا. يُرجى المحاولة مرة أخرى بعد {count} دقائق.',
+  'login.tooManyAttempts.many': 'محاولات تسجيل دخول كثيرة جدًا. يُرجى المحاولة مرة أخرى بعد {count} دقيقة.',
 };
 export default login;

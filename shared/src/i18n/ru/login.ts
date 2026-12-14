@@ -80,5 +80,9 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Вы подключаетесь по обычному HTTP, поэтому браузер отбрасывает защищённый cookie сессии TREK, и следующий запрос завершается ошибкой «Access token required». Решение: используйте HTTPS или, для домашней сети, задайте COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Открыть руководство по устранению неполадок',
+  'login.tooManyAttempts': 'Слишком много попыток входа. Повторите попытку через {count} минуты.',
+  'login.tooManyAttempts.one': 'Слишком много попыток входа. Повторите попытку через {count} минуту.',
+  'login.tooManyAttempts.few': 'Слишком много попыток входа. Повторите попытку через {count} минуты.',
+  'login.tooManyAttempts.many': 'Слишком много попыток входа. Повторите попытку через {count} минут.',
 };
 export default login;

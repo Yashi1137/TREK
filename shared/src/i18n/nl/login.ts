@@ -79,5 +79,7 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     'Je verbindt via gewoon HTTP, dus je browser weigert de beveiligde sessiecookie van TREK. Het volgende verzoek mislukt dan met "Access token required". Oplossing: gebruik HTTPS, of zet voor een homelab COOKIE_SECURE=false.',
   'login.insecureCookie.link': 'Open de gids voor probleemoplossing',
+  'login.tooManyAttempts': 'Te veel inlogpogingen. Probeer het over {count} minuten opnieuw.',
+  'login.tooManyAttempts.one': 'Te veel inlogpogingen. Probeer het over {count} minuut opnieuw.',
 };
 export default login;

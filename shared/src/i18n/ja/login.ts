@@ -79,5 +79,6 @@ const login: TranslationStrings = {
   'login.insecureCookie.body':
     '暗号化されていない HTTP で接続しているため、ブラウザーが TREK のセキュアなセッション Cookie を破棄し、次のリクエストが「Access token required」で失敗します。対処法: HTTPS を使うか、ホームラボなら COOKIE_SECURE=false を設定してください。',
   'login.insecureCookie.link': 'トラブルシューティングガイドを開く',
+  'login.tooManyAttempts': 'サインインの試行回数が多すぎます。{count} 分後にもう一度お試しください。',
 };
 export default login;
