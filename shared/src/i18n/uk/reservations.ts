@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Бронювання',
   'reservations.empty': 'Поки немає бронювань',
-  'reservations.emptyHint': 'Додайте бронювання на авіаквитки, готелі та інше',
   'reservations.add': 'Додати бронювання',
   'reservations.addManual': 'Ручне бронювання',
   'reservations.placeHint': 'Порада: бронювання краще створювати безпосередньо з місця, щоб пов’язати їх з планом дня.',
@@ -298,5 +297,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Додати до Google Wallet',
   'reservations.wallet.failed': 'Не вдалося створити картку Wallet. Повторіть спробу.',
   'reservations.wallet.undated': 'Спершу вкажіть дату бронювання: Wallet показує картку ближче до цього часу.',
+  'reservations.transportsHint': 'Перельоти, потяги та інші поїздки знаходяться в розділі «Транспорт»',
 };
 export default reservations;

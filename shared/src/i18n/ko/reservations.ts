@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': '예약',
   'reservations.empty': '아직 예약이 없습니다',
-  'reservations.emptyHint': '항공, 호텔 등의 예약을 추가하세요',
   'reservations.add': '예약 추가',
   'reservations.addManual': '직접 예약',
   'reservations.placeHint': '팁: 예약은 일별 계획과 연결하기 위해 장소에서 직접 만드는 것이 가장 좋습니다.',
@@ -276,5 +275,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Google Wallet에 추가',
   'reservations.wallet.failed': 'Wallet 패스를 만들지 못했습니다. 다시 시도하세요.',
   'reservations.wallet.undated': '먼저 예약에 날짜를 지정하세요. Wallet은 그 시간 즈음에 패스를 보여 줍니다.',
+  'reservations.transportsHint': '항공편, 기차 및 기타 이동은 교통 탭에 있습니다',
 };
 export default reservations;

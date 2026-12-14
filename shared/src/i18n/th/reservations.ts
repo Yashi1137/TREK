@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'การจอง',
   'reservations.empty': 'ยังไม่มีการจอง',
-  'reservations.emptyHint': 'เพิ่มการจองเที่ยวบิน โรงแรม และอื่นๆ',
   'reservations.add': 'เพิ่มการจอง',
   'reservations.addManual': 'การจองด้วยตนเอง',
   'reservations.placeHint': 'เคล็ดลับ: ควรสร้างการจองโดยตรงจากสถานที่เพื่อเชื่อมโยงกับแผนรายวันของคุณ',
@@ -274,5 +273,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'เพิ่มลงใน Google Wallet',
   'reservations.wallet.failed': 'สร้างบัตร Wallet ไม่สำเร็จ โปรดลองอีกครั้ง',
   'reservations.wallet.undated': 'กำหนดวันที่ให้การจองก่อน Wallet จะแสดงบัตรในช่วงเวลานั้น',
+  'reservations.transportsHint': 'เที่ยวบิน รถไฟ และการเดินทางอื่น ๆ อยู่ในการขนส่ง',
 };
 export default reservations;

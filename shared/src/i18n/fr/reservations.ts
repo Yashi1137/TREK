@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Réservations',
   'reservations.empty': 'Aucune réservation',
-  'reservations.emptyHint': 'Ajoutez des réservations pour les vols, hôtels et plus',
   'reservations.add': 'Ajouter une réservation',
   'reservations.addManual': 'Réservation manuelle',
   'reservations.placeHint':
@@ -290,5 +289,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.failed': 'Impossible de créer la carte Wallet. Réessayez.',
   'reservations.wallet.undated':
     'Donnez d’abord une date à la réservation : Wallet affiche la carte autour de ce moment.',
+  'reservations.transportsHint': 'Les vols, trains et autres trajets se trouvent dans Transports',
 };
 export default reservations;

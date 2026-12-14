@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Rezervasyonlar',
   'reservations.empty': 'Henüz rezervasyon yok',
-  'reservations.emptyHint': 'Uçuşlar, oteller ve daha fazlası için rezervasyon ekleyin',
   'reservations.add': 'Rezervasyon Ekle',
   'reservations.addManual': 'Manuel Rezervasyon',
   'reservations.placeHint':
@@ -285,5 +284,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Google Cüzdan’a Ekle',
   'reservations.wallet.failed': 'Cüzdan kartı oluşturulamadı. Lütfen tekrar deneyin.',
   'reservations.wallet.undated': 'Önce rezervasyona bir tarih verin: Cüzdan kartı o zamana yakın gösterir.',
+  'reservations.transportsHint': 'Uçuşlar, trenler ve diğer yolculuklar Ulaşım sekmesindedir',
 };
 export default reservations;

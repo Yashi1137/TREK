@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Rezervácie',
   'reservations.empty': 'Zatiaľ žiadne rezervácie',
-  'reservations.emptyHint': 'Pridajte rezervácie letov, hotelov a ďalších',
   'reservations.add': 'Pridať rezerváciu',
   'reservations.addManual': 'Ručná rezervácia',
   'reservations.placeHint':
@@ -294,5 +293,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Pridať do Google Wallet',
   'reservations.wallet.failed': 'Kartu do Wallet sa nepodarilo vytvoriť. Skúste to znova.',
   'reservations.wallet.undated': 'Najprv rezervácii zadajte dátum: Wallet kartu zobrazí okolo toho času.',
+  'reservations.transportsHint': 'Lety, vlaky a ďalšie cesty patria do sekcie Doprava',
 };
 export default reservations;

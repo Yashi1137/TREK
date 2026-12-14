@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'הזמנות',
   'reservations.empty': 'עדיין אין הזמנות',
-  'reservations.emptyHint': 'הוסיפו הזמנות לטיסות, מלונות ועוד',
   'reservations.add': 'הוספת הזמנה',
   'reservations.addManual': 'הזמנה ידנית',
   'reservations.placeHint': 'טיפ: עדיף ליצור הזמנות ישירות ממקום כדי לקשר אותן לתוכנית היומית.',
@@ -287,6 +286,7 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'הוספה ל-Google Wallet',
   'reservations.wallet.failed': 'לא ניתן היה ליצור את כרטיס ה-Wallet. אנא נסו שוב.',
   'reservations.wallet.undated': 'קודם תנו להזמנה תאריך: Wallet מציג את הכרטיס סביב המועד שלה.',
+  'reservations.transportsHint': 'טיסות, רכבות ונסיעות אחרות נמצאות בתחבורה',
 };
 
 export default reservations;

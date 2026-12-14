@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': '予約',
   'reservations.empty': '予約はまだありません',
-  'reservations.emptyHint': '航空券、ホテルなどの予約を追加しましょう',
   'reservations.add': '予約を追加',
   'reservations.addManual': '手動予約',
   'reservations.placeHint': 'ヒント：予約は場所から直接作成すると、日別計画に紐づけやすくなります。',
@@ -277,5 +276,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Google Walletに追加',
   'reservations.wallet.failed': 'Walletパスを作成できませんでした。もう一度お試しください。',
   'reservations.wallet.undated': '先に予約に日付を入れてください。Walletはその時刻の前後にパスを表示します。',
+  'reservations.transportsHint': 'フライトや列車などの移動は「移動」タブにあります',
 };
 export default reservations;

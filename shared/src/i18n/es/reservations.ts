@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Reservas',
   'reservations.empty': 'Aún no hay reservas',
-  'reservations.emptyHint': 'Añade reservas de vuelos, hoteles y más',
   'reservations.add': 'Añadir reserva',
   'reservations.addManual': 'Reserva manual',
   'reservations.placeHint':
@@ -286,5 +285,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Añadir a Google Wallet',
   'reservations.wallet.failed': 'No se pudo crear el pase de Wallet. Inténtalo de nuevo.',
   'reservations.wallet.undated': 'Primero ponle una fecha a la reserva: Wallet muestra el pase en torno a ese momento.',
+  'reservations.transportsHint': 'Los vuelos, trenes y otros trayectos van en Transportes',
 };
 export default reservations;

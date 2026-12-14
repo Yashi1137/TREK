@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Boekingen',
   'reservations.empty': 'Nog geen reserveringen',
-  'reservations.emptyHint': 'Voeg reserveringen toe voor vluchten, hotels en meer',
   'reservations.add': 'Reservering toevoegen',
   'reservations.addManual': 'Handmatige boeking',
   'reservations.placeHint':
@@ -286,5 +285,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Voeg toe aan Google Wallet',
   'reservations.wallet.failed': 'De Wallet-pas kon niet worden gemaakt. Probeer het opnieuw.',
   'reservations.wallet.undated': 'Geef de boeking eerst een datum: Wallet toont de pas rond dat moment.',
+  'reservations.transportsHint': 'Vluchten, treinen en andere reizen staan onder Transport',
 };
 export default reservations;

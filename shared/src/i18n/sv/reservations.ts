@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Bokningar',
   'reservations.empty': 'Inga bokningar än',
-  'reservations.emptyHint': 'Lägg till bokningar av flyg, hotell och annat',
   'reservations.add': 'Lägg till bokning',
   'reservations.addManual': 'Manuell bokning',
   'reservations.placeHint':
@@ -285,5 +284,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Lägg till i Google Wallet',
   'reservations.wallet.failed': 'Wallet-kortet kunde inte skapas. Försök igen.',
   'reservations.wallet.undated': 'Ge bokningen ett datum först: Wallet visar kortet runt den tiden.',
+  'reservations.transportsHint': 'Flyg, tåg och andra resor finns under Transporter',
 };
 export default reservations;

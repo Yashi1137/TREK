@@ -40,6 +40,8 @@ interface ReservationsPanelProps {
   onEdit: (reservation: Reservation) => void
   onDelete: (id: number) => void
   onNavigateToFiles: () => void
+  /** Opens the Transports tab: an empty Bookings tab points there, since flights and trains live in it. */
+  onOpenTransports?: () => void
   titleKey?: string
   addManualKey?: string
   /** Which plugin view this panel represents — the transports tab is its own
@@ -72,7 +74,7 @@ const CTA_STYLE: CSSProperties = {
 
 export default function ReservationsPanel({
   tripId, reservations, days, assignments, files = [], onAdd, onImport, bookingImportAvailable, onAirTrailImport,
-  airTrailAvailable, onEdit, onDelete, onNavigateToFiles, titleKey = 'reservations.title', addManualKey = 'reservations.addManual',
+  airTrailAvailable, onEdit, onDelete, onNavigateToFiles, onOpenTransports, titleKey = 'reservations.title', addManualKey = 'reservations.addManual',
   contributionView = 'reservations', tripMembers = [], contextReservations = [], onShowOnMap, isOnMap, onEditExpense, onChangeRoute,
 }: ReservationsPanelProps) {
   const { t, locale } = useTranslation()
@@ -171,6 +173,7 @@ export default function ReservationsPanel({
     />
   )
 
+  const transportsHint = kind === 'bookings' && !!onOpenTransports
   const content = (() => {
     if (reservations.length === 0) {
       return (
@@ -179,11 +182,20 @@ export default function ReservationsPanel({
           title={t(kind === 'transports' ? 'transport.empty' : 'reservations.empty')}
           // On a fresh trip the toolbar controls sit far right above an empty
           // page, so the import in particular went unnoticed (#2007).
-          action={canEdit ? (
-            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
+          action={canEdit || transportsHint ? (
+            <div className="flex flex-col items-center gap-3">
+            {canEdit && <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
               <button type="button" onClick={onAdd} className="bg-accent text-accent-text" style={CTA_STYLE}><Plus size={14} strokeWidth={2} />{t(addManualKey)}</button>
               {importAction && <button type="button" onClick={importAction} className="bg-surface-card text-content" style={{ ...CTA_STYLE, border: '1px solid var(--border-primary)' }}><Download size={14} strokeWidth={2} />{t('reservations.import.cta')}</button>}
               {airTrailAction && <button type="button" onClick={airTrailAction} className="bg-surface-secondary text-content" style={{ ...CTA_STYLE, border: '1px solid var(--border-primary)' }}><Plane size={14} strokeWidth={2} />{t('reservations.airtrail.cta')}</button>}
+            </div>}
+            {transportsHint && (
+              // Flights and trains live in their own tab; a first booking of one
+              // was looked for here, so the empty tab says where it went.
+              <button type="button" onClick={onOpenTransports} className="inline-flex items-center gap-1.5 text-content-muted hover:text-content" style={fs(12.5, 'body')}>
+                <Plane size={13} strokeWidth={2} />{t('reservations.transportsHint')}
+              </button>
+            )}
             </div>
           ) : undefined}
         />

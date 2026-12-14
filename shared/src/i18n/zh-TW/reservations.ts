@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': '預訂',
   'reservations.empty': '暫無預訂',
-  'reservations.emptyHint': '新增航班、酒店等預訂資訊',
   'reservations.add': '新增預訂',
   'reservations.addManual': '手動新增',
   'reservations.placeHint': '提示：建議從地點直接建立預訂，以便與日程計劃關聯。',
@@ -271,5 +270,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': '加入 Google 錢包',
   'reservations.wallet.failed': '無法產生錢包票卡。請重試。',
   'reservations.wallet.undated': '請先為訂位設定日期：錢包會在那個時間前後顯示票卡。',
+  'reservations.transportsHint': '航班、火車及其他行程請在「交通」中查看',
 };
 export default reservations;

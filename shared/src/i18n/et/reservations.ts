@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Broneeringud',
   'reservations.empty': 'Broneeringuid veel pole',
-  'reservations.emptyHint': 'Lisa lendude, hotellide ja muid broneeringuid',
   'reservations.add': 'Lisa broneering',
   'reservations.addManual': 'Käsitsi broneering',
   'reservations.placeHint': 'Vihje: broneeringuid on kõige parem luua otse koha juurest, et siduda need päevaplaaniga.',
@@ -286,5 +285,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Lisa Google Walletisse',
   'reservations.wallet.failed': 'Walleti passi ei õnnestunud luua. Proovi uuesti.',
   'reservations.wallet.undated': 'Anna broneeringule kõigepealt kuupäev: Wallet näitab passi selle aja paiku.',
+  'reservations.transportsHint': 'Lennud, rongid ja muud sõidud on jaotises Transport',
 };
 export default reservations;

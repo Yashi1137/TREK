@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Reserves',
   'reservations.empty': 'Encara no hi ha reserves',
-  'reservations.emptyHint': 'Afegeix reserves de vols, hotels i més',
   'reservations.add': 'Afegeix una reserva',
   'reservations.addManual': 'Reserva manual',
   'reservations.placeHint':
@@ -287,5 +286,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.failed': 'No s’ha pogut crear el passi de Wallet. Torna-ho a provar.',
   'reservations.wallet.undated':
     'Primer posa una data a la reserva: Wallet mostra el passi al voltant d’aquell moment.',
+  'reservations.transportsHint': 'Els vols, els trens i altres trajectes van a Transports',
 };
 export default reservations;

@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': '预订',
   'reservations.empty': '暂无预订',
-  'reservations.emptyHint': '添加航班、酒店等预订信息',
   'reservations.add': '添加预订',
   'reservations.addManual': '手动添加',
   'reservations.placeHint': '提示：建议从地点直接创建预订，以便与日程计划关联。',
@@ -271,5 +270,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': '添加到 Google 钱包',
   'reservations.wallet.failed': '无法生成钱包卡券。请重试。',
   'reservations.wallet.undated': '请先为预订设置日期：钱包会在那个时间前后显示卡券。',
+  'reservations.transportsHint': '航班、火车及其他行程请在“交通”中查看',
 };
 export default reservations;

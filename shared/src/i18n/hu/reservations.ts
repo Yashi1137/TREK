@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Foglalások',
   'reservations.empty': 'Még nincsenek foglalások',
-  'reservations.emptyHint': 'Adj hozzá foglalásokat repülőkhöz, szállodákhoz és egyebekhez',
   'reservations.add': 'Foglalás hozzáadása',
   'reservations.addManual': 'Kézi foglalás',
   'reservations.placeHint':
@@ -288,5 +287,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Hozzáadás a Google Wallethez',
   'reservations.wallet.failed': 'Nem sikerült létrehozni a Wallet-kártyát. Próbáld újra.',
   'reservations.wallet.undated': 'Előbb adj dátumot a foglalásnak: a Wallet az időpont körül jeleníti meg a kártyát.',
+  'reservations.transportsHint': 'A repülőjáratok, vonatok és más utak a Közlekedés fülre kerülnek',
 };
 export default reservations;

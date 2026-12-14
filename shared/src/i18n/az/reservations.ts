@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Rezervasiyalar',
   'reservations.empty': 'Hələ rezervasiya yoxdur',
-  'reservations.emptyHint': 'Uçuşlar, otellər və digər xidmətlər üçün rezervasiyalar əlavə edin',
   'reservations.add': 'Rezervasiya əlavə et',
   'reservations.addManual': 'Əl ilə rezervasiya et',
   'reservations.placeHint':
@@ -317,6 +316,7 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Google Wallet-ə əlavə et',
   'reservations.wallet.failed': 'Wallet kartını yaratmaq alınmadı. Yenidən cəhd edin.',
   'reservations.wallet.undated': 'Əvvəlcə rezervasiyaya tarix verin: Wallet kartı həmin vaxta yaxın göstərir.',
+  'reservations.transportsHint': 'Uçuşlar, qatarlar və digər səfərlər Nəqliyyat bölməsindədir',
 };
 
 export default reservations;

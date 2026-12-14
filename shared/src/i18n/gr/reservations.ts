@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Κρατήσεις',
   'reservations.empty': 'Δεν υπάρχουν κρατήσεις ακόμη',
-  'reservations.emptyHint': 'Προσθέστε κρατήσεις για πτήσεις, ξενοδοχεία και άλλα',
   'reservations.add': 'Προσθήκη Κράτησης',
   'reservations.addManual': 'Χειροκίνητη Κράτηση',
   'reservations.placeHint':
@@ -289,5 +288,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.failed': 'Δεν ήταν δυνατή η δημιουργία της κάρτας Wallet. Δοκιμάστε ξανά.',
   'reservations.wallet.undated':
     'Δώστε πρώτα ημερομηνία στην κράτηση: το Wallet εμφανίζει την κάρτα γύρω από εκείνη την ώρα.',
+  'reservations.transportsHint': 'Οι πτήσεις, τα τρένα και άλλες μετακινήσεις μπαίνουν στις Μεταφορές',
 };
 export default reservations;

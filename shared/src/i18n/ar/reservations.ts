@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'الحجوزات',
   'reservations.empty': 'لا توجد حجوزات بعد',
-  'reservations.emptyHint': 'أضف حجوزات للرحلات الجوية والفنادق وغير ذلك',
   'reservations.add': 'إضافة حجز',
   'reservations.addManual': 'حجز يدوي',
   'reservations.placeHint': 'نصيحة: يُفضل إنشاء الحجوزات مباشرة من مكان لربطها بخطة اليوم.',
@@ -309,5 +308,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'إضافة إلى Google Wallet',
   'reservations.wallet.failed': 'تعذّر إنشاء بطاقة Wallet. حاول مرة أخرى.',
   'reservations.wallet.undated': 'حدّد تاريخًا للحجز أولًا: يعرض Wallet البطاقة قرب موعده.',
+  'reservations.transportsHint': 'الرحلات الجوية والقطارات وغيرها من وسائل السفر موجودة في المواصلات',
 };
 export default reservations;

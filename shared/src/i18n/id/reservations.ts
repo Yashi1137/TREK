@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Pemesanan',
   'reservations.empty': 'Belum ada reservasi',
-  'reservations.emptyHint': 'Tambahkan reservasi untuk penerbangan, hotel, dan lainnya',
   'reservations.add': 'Tambah Reservasi',
   'reservations.addManual': 'Pemesanan Manual',
   'reservations.placeHint':
@@ -277,5 +276,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Tambahkan ke Google Wallet',
   'reservations.wallet.failed': 'Pass Wallet tidak dapat dibuat. Silakan coba lagi.',
   'reservations.wallet.undated': 'Beri tanggal pada pemesanan dulu: Wallet menampilkan pass di sekitar waktunya.',
+  'reservations.transportsHint': 'Penerbangan, kereta, dan perjalanan lain ada di Transportasi',
 };
 export default reservations;

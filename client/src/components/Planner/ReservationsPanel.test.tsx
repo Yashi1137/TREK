@@ -1,4 +1,4 @@
-// FE-COMP-RES-001 to FE-COMP-RES-040, FE-PLANNER-RESP-016 to FE-PLANNER-RESP-080
+// FE-COMP-RES-001 to FE-COMP-RES-040, FE-PLANNER-RESP-016 to FE-PLANNER-RESP-082
 import { render, screen, fireEvent, waitFor, within } from '../../../tests/helpers/render';
 import userEvent from '@testing-library/user-event';
 import { http, HttpResponse } from 'msw';
@@ -968,5 +968,19 @@ describe('ReservationsPanel', () => {
     const shown = screen.getByText('javascript:alert(1)');
     expect(shown.closest('a')).toBeNull();
     expect(document.querySelector('a[href^="javascript:"]')).toBeNull();
+  });
+});
+
+describe('ReservationsPanel transports hint', () => {
+  it('FE-PLANNER-RESP-081: an empty Bookings tab points to Transports and opens it', async () => {
+    const onOpenTransports = vi.fn();
+    render(<ReservationsPanel {...defaultProps} onOpenTransports={onOpenTransports} />);
+    await userEvent.click(screen.getByRole('button', { name: 'Flights, trains and other travel go in Transports' }));
+    expect(onOpenTransports).toHaveBeenCalledTimes(1);
+  });
+
+  it('FE-PLANNER-RESP-082: the Transports tab itself shows no such hint', () => {
+    render(<ReservationsPanel {...defaultProps} contributionView="transports" onOpenTransports={vi.fn()} />);
+    expect(screen.queryByText('Flights, trains and other travel go in Transports')).toBeNull();
   });
 });

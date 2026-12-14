@@ -314,6 +314,8 @@ export function useTripPlanner({ placeLinkState }: { placeLinkState?: unknown } 
   // Each link it takes is counted, so the phone shell can open the right part of the tab.
   const [tabLink, setTabLink] = useState<{ tab: string; seq: number } | null>(null)
   const onTabLinked = useCallback((tab: string) => setTabLink(prev => ({ tab, seq: (prev?.seq ?? 0) + 1 })), [])
+  // An empty Bookings tab points here: flights and trains live in Transports.
+  const openTransportsTab = (): void => handleTabChange('transports')
   useAssistantTabLink({ searchParams, setSearchParams, activeTab, selectTab: handleTabChange, onLinked: onTabLinked })
 
   // handleTabChange is where a tab's lazy load and its session memory happen, and
@@ -783,7 +785,7 @@ export function useTripPlanner({ placeLinkState }: { placeLinkState?: unknown } 
     dawarichTrailShown, toggleDawarichTrail, dawarichTrail, dawarichHiddenDates, dawarichEnabled: !!enabledAddons.dawarich,
     followTrack, roadtripViaCounts,
     allowedFileTypes, tripMembers, setTripMembers, refreshMembers, loadAccommodations,
-    TRANSPORT_TYPES, TRIP_TABS, activeTab, setActiveTab, handleTabChange, tabLink,
+    TRANSPORT_TYPES, TRIP_TABS, activeTab, setActiveTab, handleTabChange, openTransportsTab, tabLink,
     // Not on a narrow screen, where the plan tab portals its own controls over the page.
     planMapKept: keptMapTabs.has('plan') && !isMobile, tourMapKept: keptMapTabs.has('tour-planner'),
     tourStageClass: activeTab === 'tour-planner' ? 'absolute inset-0' : 'invisible absolute inset-0',

@@ -69,7 +69,7 @@ function TripPlannerPageDesktop(): React.ReactElement | null {
     pushUndo, undo, canUndo, lastActionLabel, handleUndo,
     enabledAddons, collabFeatures, journalId, tripAccommodations, setTripAccommodations,
     roadtripMode, toggleRoadtripMode, roadtripActive, roadtripRoutes, roadtripLineColors, roadtripMapLines, roadtripMapPlaces, collapsedRoadtripDays, toggleRoadtripDay, roadtripCorridor,
-    overviewActive, tripOverview, overviewShown,
+    overviewActive, tripOverview, overviewShown, openTransportsTab,
     dawarichEnabled, dawarichTrailShown, toggleDawarichTrail, dawarichTrail, dawarichHiddenDates,
     followTrack, roadtripViaCounts,
     allowedFileTypes, tripMembers, setTripMembers, refreshMembers, loadAccommodations,
@@ -726,7 +726,7 @@ function TripPlannerPageDesktop(): React.ReactElement | null {
                 bookingImportAvailable={bookingImportAvailable}
                 onEdit={(r) => { setEditingReservation(r); setShowReservationModal(true) }}
                 onDelete={handleDeleteReservation}
-                onNavigateToFiles={() => handleTabChange('dateien')}
+                onNavigateToFiles={() => handleTabChange('dateien')} onOpenTransports={openTransportsTab}
                 tripMembers={tripMembers}
                 contextReservations={reservations.filter(r => TRANSPORT_TYPES.has(r.type))}
                 onEditExpense={(item) => openBookingExpense({ editItem: item })}

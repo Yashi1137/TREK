@@ -3,7 +3,6 @@ import type { TranslationStrings } from '../types';
 const reservations: TranslationStrings = {
   'reservations.title': 'Đặt chỗ',
   'reservations.empty': 'Chưa có đặt chỗ nào',
-  'reservations.emptyHint': 'Thêm đặt chỗ cho chuyến bay, khách sạn và hơn thế nữa',
   'reservations.add': 'Thêm đặt chỗ',
   'reservations.addManual': 'Thêm đặt chỗ',
   'reservations.placeHint':
@@ -280,5 +279,6 @@ const reservations: TranslationStrings = {
   'reservations.wallet.addGoogle': 'Thêm vào Google Wallet',
   'reservations.wallet.failed': 'Không thể tạo thẻ Wallet. Vui lòng thử lại.',
   'reservations.wallet.undated': 'Hãy đặt ngày cho đặt chỗ trước: Wallet sẽ hiện thẻ vào khoảng thời gian đó.',
+  'reservations.transportsHint': 'Chuyến bay, tàu hỏa và các chuyến đi khác nằm trong Di chuyển',
 };
 export default reservations;
