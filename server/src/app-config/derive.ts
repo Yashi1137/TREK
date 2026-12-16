@@ -195,6 +195,13 @@ export function deriveMaps(raw: RawEnv) {
     /** CARTO basemap key; without one the tiles come back watermarked (#2054). Public too. */
     cartoKey: raw.CARTO_API_KEY || undefined,
     /**
+     * Keys for trip research: the official YouTube Data API and a Reddit app
+     * (client credentials). Each source without its key is skipped, never an error.
+     */
+    youtubeApiKey: raw.YOUTUBE_API_KEY || undefined,
+    redditClientId: raw.REDDIT_CLIENT_ID || undefined,
+    redditClientSecret: raw.REDDIT_CLIENT_SECRET || undefined,
+    /**
      * MAP_EXTRA_CONNECT_HOSTS: the tile and style hosts a GL map may fetch from
      * beyond the ones TREK ships, added to the CSP connect-src and handed to the
      * client in the app config, so both read one list. The boot refuses a bad

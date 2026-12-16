@@ -75,6 +75,7 @@ const assistant: TranslationStrings = {
   'assistant.privacy.notSharedBook': '不包括你的密碼和其他旅程。頁面的圖片只有在你允許後才會傳送。',
   'assistant.empty.title': '我們要規劃什麼？',
   'assistant.empty.readOnly': '你只能檢視這趟旅程，所以我可以回答問題，但不能做任何變更。',
+  'assistant.suggest.planTrip': '✨ 根據旅行者的推薦規劃我的整趟行程',
   'assistant.suggest.planFirstDays': '幫我規劃前幾天',
   'assistant.suggest.mustSee': '這裡有什麼不能錯過的？',
   'assistant.suggest.packingList': '為這趟旅程列一份行李清單',

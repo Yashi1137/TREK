@@ -83,6 +83,7 @@ const assistant: TranslationStrings = {
     'Niet je wachtwoord of je andere reisverslagen. Een afbeelding van een pagina gaat pas mee als jij dat toestaat.',
   'assistant.empty.title': 'Wat gaan we plannen?',
   'assistant.empty.readOnly': 'Je kunt deze reis alleen bekijken, dus ik beantwoord vragen maar verander niets.',
+  'assistant.suggest.planTrip': '✨ Plan mijn hele reis op basis van tips van reizigers',
   'assistant.suggest.planFirstDays': 'Plan de eerste dagen voor me',
   'assistant.suggest.mustSee': 'Wat mag ik hier niet missen?',
   'assistant.suggest.packingList': 'Maak een paklijst voor deze reis',

@@ -84,6 +84,7 @@ const assistant: TranslationStrings = {
   'assistant.empty.title': 'Mida me planeerime?',
   'assistant.empty.readOnly':
     'Sa saad seda reisi ainult vaadata, seega saan küsimustele vastata, kuid mitte midagi muuta.',
+  'assistant.suggest.planTrip': '✨ Planeeri kogu mu reis reisijate soovituste järgi',
   'assistant.suggest.planFirstDays': 'Planeeri mulle esimesed päevad',
   'assistant.suggest.mustSee': 'Mida ma siin kindlasti nägema peaksin?',
   'assistant.suggest.packingList': 'Koosta selle reisi pakkimisnimekiri',

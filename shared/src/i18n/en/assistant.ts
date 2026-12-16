@@ -80,6 +80,7 @@ const assistant: TranslationStrings = {
     'Not your password or your other journeys. A picture of a page goes only once you allow it.',
   'assistant.empty.title': 'What are we planning?',
   'assistant.empty.readOnly': 'You can only view this trip, so I can answer questions but not change anything.',
+  'assistant.suggest.planTrip': '✨ Plan my whole trip from what travellers recommend',
   'assistant.suggest.planFirstDays': 'Plan the first days for me',
   'assistant.suggest.mustSee': 'What shouldn’t I miss here?',
   'assistant.suggest.packingList': 'Make a packing list for this trip',

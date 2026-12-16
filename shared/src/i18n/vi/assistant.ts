@@ -81,6 +81,7 @@ const assistant: TranslationStrings = {
   'assistant.empty.title': 'Chúng ta lên kế hoạch gì đây?',
   'assistant.empty.readOnly':
     'Bạn chỉ có thể xem chuyến đi này, nên tôi có thể trả lời câu hỏi nhưng không thay đổi gì.',
+  'assistant.suggest.planTrip': '✨ Lên kế hoạch cả chuyến đi theo gợi ý của du khách',
   'assistant.suggest.planFirstDays': 'Lên kế hoạch mấy ngày đầu giúp tôi',
   'assistant.suggest.mustSee': 'Ở đây có gì không nên bỏ lỡ?',
   'assistant.suggest.packingList': 'Lập danh sách đồ cần mang cho chuyến đi này',

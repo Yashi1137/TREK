@@ -85,6 +85,7 @@ const assistant: TranslationStrings = {
     'Nie Twoje hasło ani inne dzienniki podróży. Obraz strony trafia dalej dopiero wtedy, gdy na to pozwolisz.',
   'assistant.empty.title': 'Co planujemy?',
   'assistant.empty.readOnly': 'Możesz tylko przeglądać tę podróż, więc odpowiem na pytania, ale niczego nie zmienię.',
+  'assistant.suggest.planTrip': '✨ Zaplanuj całą moją podróż według poleceń podróżników',
   'assistant.suggest.planFirstDays': 'Zaplanuj mi pierwsze dni',
   'assistant.suggest.mustSee': 'Czego nie mogę tu przegapić?',
   'assistant.suggest.packingList': 'Zrób listę rzeczy do spakowania na tę podróż',

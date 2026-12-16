@@ -17,6 +17,7 @@ export * from './common/strip-trailing-slashes';
 // Domain contracts
 export * from './weather/weather.schema';
 export * from './weather/wind.schema';
+export * from './trip-research/trip-research.schema';
 export * from './paddle/paddle-obstacles.schema';
 export * from './paddle/paddle-route-relation';
 export * from './paddle/paddle-regions.schema';

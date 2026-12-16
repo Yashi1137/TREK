@@ -84,6 +84,7 @@ const assistant: TranslationStrings = {
     'Ni la teva contrasenya ni les teves altres travesies. La imatge d’una pàgina només s’envia quan tu ho permets.',
   'assistant.empty.title': 'Què planifiquem?',
   'assistant.empty.readOnly': 'Només pots veure aquest viatge, així que puc respondre preguntes però no canviar res.',
+  'assistant.suggest.planTrip': '✨ Planifica tot el meu viatge amb el que recomanen els viatgers',
   'assistant.suggest.planFirstDays': 'Planifica’m els primers dies',
   'assistant.suggest.mustSee': 'Què no m’hauria de perdre aquí?',
   'assistant.suggest.packingList': 'Fes una llista d’equipatge per a aquest viatge',

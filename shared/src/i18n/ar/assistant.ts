@@ -81,6 +81,7 @@ const assistant: TranslationStrings = {
   'assistant.privacy.notSharedBook': 'لا كلمة مرورك ولا يومياتك الأخرى. لا تُرسل صورة أي صفحة إلا بعد أن تسمح بذلك.',
   'assistant.empty.title': 'ماذا نخطط؟',
   'assistant.empty.readOnly': 'يمكنك عرض هذه الرحلة فقط، لذا أستطيع الإجابة عن الأسئلة لكن لا أغيّر شيئًا.',
+  'assistant.suggest.planTrip': '✨ خطّط رحلتي كاملةً بناءً على توصيات المسافرين',
   'assistant.suggest.planFirstDays': 'خطط لي الأيام الأولى',
   'assistant.suggest.mustSee': 'ما الذي لا ينبغي أن يفوتني هنا؟',
   'assistant.suggest.packingList': 'أعد قائمة أمتعة لهذه الرحلة',

@@ -217,6 +217,8 @@ interface AssistantSuggestion {
 
 const PHASE_SUGGESTIONS: Record<TripPhase, AssistantSuggestion[]> = {
   empty: [
+    // First on an empty trip: the whole plan, researched from what travellers recommend.
+    { id: 'planTrip', labelKey: 'assistant.suggest.planTrip', writes: true },
     { id: 'planFirstDays', labelKey: 'assistant.suggest.planFirstDays', writes: true },
     { id: 'mustSee', labelKey: 'assistant.suggest.mustSee' },
     { id: 'packingList', labelKey: 'assistant.suggest.packingList', writes: true },

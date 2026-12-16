@@ -1,5 +1,5 @@
 /**
- * FE-AI-MODEL-001 to FE-AI-MODEL-012
+ * FE-AI-MODEL-001 to FE-AI-MODEL-013
  *
  * The pure half of the assistant's views: how a stored message reaches
  * @assistant-ui, what each error offers, how a reading tool is named while it
@@ -204,5 +204,13 @@ describe('suggestions', () => {
       'assistant.suggest.settleUp',
       'assistant.suggest.recap',
     ]);
+  });
+});
+
+describe('the plan-my-trip suggestion', () => {
+  it('FE-AI-MODEL-013: an empty trip offers the whole researched plan first, only to someone who may edit', () => {
+    expect(suggestionsFor({ phase: 'empty', canEdit: true })[0]?.labelKey).toBe('assistant.suggest.planTrip');
+    expect(suggestionsFor({ phase: 'empty', canEdit: false }).some((s) => s.id === 'planTrip')).toBe(false);
+    expect(suggestionsFor({ phase: 'upcoming', canEdit: true }).some((s) => s.id === 'planTrip')).toBe(false);
   });
 });

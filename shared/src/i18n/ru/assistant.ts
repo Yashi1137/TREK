@@ -85,6 +85,7 @@ const assistant: TranslationStrings = {
   'assistant.empty.title': 'Что планируем?',
   'assistant.empty.readOnly':
     'Эту поездку вы можете только просматривать, поэтому я отвечу на вопросы, но ничего не изменю.',
+  'assistant.suggest.planTrip': '✨ Спланируй всю поездку по рекомендациям путешественников',
   'assistant.suggest.planFirstDays': 'Спланируй мне первые дни',
   'assistant.suggest.mustSee': 'Что здесь нельзя пропустить?',
   'assistant.suggest.packingList': 'Составь список вещей для этой поездки',

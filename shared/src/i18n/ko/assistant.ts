@@ -79,6 +79,7 @@ const assistant: TranslationStrings = {
     '비밀번호와 다른 여행 기록은 공유되지 않습니다. 페이지 이미지는 허용한 뒤에만 전송됩니다.',
   'assistant.empty.title': '무엇을 계획할까요?',
   'assistant.empty.readOnly': '이 여행은 보기만 할 수 있어서 질문에는 답하지만 아무것도 바꿀 수 없어요.',
+  'assistant.suggest.planTrip': '✨ 여행자 추천을 바탕으로 전체 여행을 계획해 줘',
   'assistant.suggest.planFirstDays': '처음 며칠 일정을 짜 줘',
   'assistant.suggest.mustSee': '여기서 놓치면 안 되는 건?',
   'assistant.suggest.packingList': '이 여행용 짐 목록을 만들어 줘',

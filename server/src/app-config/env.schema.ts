@@ -235,6 +235,9 @@ export const envSchema = z.object({
   AMAP_API_SECRET: anyString,
   MAPBOX_ACCESS_TOKEN: anyString,
   CARTO_API_KEY: anyString,
+  YOUTUBE_API_KEY: anyString,
+  REDDIT_CLIENT_ID: anyString,
+  REDDIT_CLIENT_SECRET: anyString,
   // Tile and style hosts a GL map may fetch from beyond the ones TREK ships. Every
   // entry widens the Content-Security-Policy, so one that is not a plain host name
   // refuses the boot rather than being dropped or read loosely.

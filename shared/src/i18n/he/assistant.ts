@@ -78,6 +78,7 @@ const assistant: TranslationStrings = {
   'assistant.privacy.notSharedBook': 'הסיסמה ויומני המסע האחרים שלכם לא משותפים. תמונה של עמוד נשלחת רק לאחר אישורכם.',
   'assistant.empty.title': 'מה מתכננים?',
   'assistant.empty.readOnly': 'יש לכם הרשאת צפייה בלבד בטיול הזה, אז אוכל לענות על שאלות אבל לא לשנות דבר.',
+  'assistant.suggest.planTrip': '✨ תכנן את כל הטיול שלי לפי המלצות של מטיילים',
   'assistant.suggest.planFirstDays': 'תכנן לנו את הימים הראשונים',
   'assistant.suggest.mustSee': 'מה אסור לנו לפספס כאן?',
   'assistant.suggest.packingList': 'הכן רשימת ציוד לטיול הזה',

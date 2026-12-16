@@ -84,6 +84,7 @@ const assistant: TranslationStrings = {
     'Inte ditt lösenord eller dina andra resedagböcker. En bild av en sida skickas först när du tillåter det.',
   'assistant.empty.title': 'Vad planerar vi?',
   'assistant.empty.readOnly': 'Du kan bara visa den här resan, så jag kan svara på frågor men inte ändra något.',
+  'assistant.suggest.planTrip': '✨ Planera hela min resa utifrån vad resenärer rekommenderar',
   'assistant.suggest.planFirstDays': 'Planera de första dagarna åt mig',
   'assistant.suggest.mustSee': 'Vad får jag inte missa här?',
   'assistant.suggest.packingList': 'Gör en packlista för den här resan',

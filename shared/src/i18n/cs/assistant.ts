@@ -82,6 +82,7 @@ const assistant: TranslationStrings = {
     'Ne tvoje heslo ani tvoje další cestovní deníky. Obrázek stránky odejde, až když to povolíš.',
   'assistant.empty.title': 'Co budeme plánovat?',
   'assistant.empty.readOnly': 'Tuhle cestu můžeš jen prohlížet, takže odpovím na otázky, ale nic nezměním.',
+  'assistant.suggest.planTrip': '✨ Naplánuj celou cestu podle doporučení cestovatelů',
   'assistant.suggest.planFirstDays': 'Naplánuj mi první dny',
   'assistant.suggest.mustSee': 'Co si tu nesmím nechat ujít?',
   'assistant.suggest.packingList': 'Udělej seznam věcí na tuto cestu',

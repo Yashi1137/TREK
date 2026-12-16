@@ -80,6 +80,7 @@ const assistant: TranslationStrings = {
     'パスワードとほかの日記は共有されません。ページの画像は、あなたが許可したときにだけ送信されます。',
   'assistant.empty.title': '何を計画しましょうか？',
   'assistant.empty.readOnly': 'この旅行は閲覧のみなので、質問には答えられますが、変更はできません。',
+  'assistant.suggest.planTrip': '✨ 旅行者のおすすめから旅程をまるごと計画して',
   'assistant.suggest.planFirstDays': '最初の数日を計画して',
   'assistant.suggest.mustSee': 'ここで見逃せないものは？',
   'assistant.suggest.packingList': 'この旅行の持ち物リストを作って',

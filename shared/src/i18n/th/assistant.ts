@@ -75,6 +75,7 @@ const assistant: TranslationStrings = {
   'assistant.privacy.notSharedBook': 'ไม่รวมรหัสผ่านและการเดินทางอื่นของคุณ ภาพของหน้าจะถูกส่งก็ต่อเมื่อคุณอนุญาตแล้วเท่านั้น',
   'assistant.empty.title': 'เราจะวางแผนอะไรกันดี',
   'assistant.empty.readOnly': 'คุณดูทริปนี้ได้อย่างเดียว ฉันจึงตอบคำถามได้แต่เปลี่ยนแปลงอะไรไม่ได้',
+  'assistant.suggest.planTrip': '✨ วางแผนทริปทั้งหมดของฉันจากคำแนะนำของนักเดินทาง',
   'assistant.suggest.planFirstDays': 'ช่วยวางแผนวันแรก ๆ ให้หน่อย',
   'assistant.suggest.mustSee': 'ที่นี่มีอะไรที่ไม่ควรพลาด',
   'assistant.suggest.packingList': 'จัดรายการของที่ต้องเตรียมสำหรับทริปนี้',

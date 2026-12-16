@@ -84,6 +84,7 @@ const assistant: TranslationStrings = {
   'assistant.empty.title': 'Nəyi planlaşdırırıq?',
   'assistant.empty.readOnly':
     'Bu səyahətə yalnız baxa bilərsiniz, ona görə suallara cavab verə bilərəm, amma heç nəyi dəyişə bilmərəm.',
+  'assistant.suggest.planTrip': '✨ Səyahətçilərin tövsiyələrinə görə bütün səfərimi planla',
   'assistant.suggest.planFirstDays': 'İlk günləri mənim üçün planlaşdır',
   'assistant.suggest.mustSee': 'Burada nəyi qaçırmamalıyam?',
   'assistant.suggest.packingList': 'Bu səyahət üçün əşya siyahısı hazırla',

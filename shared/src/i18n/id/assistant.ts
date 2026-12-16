@@ -81,6 +81,7 @@ const assistant: TranslationStrings = {
   'assistant.empty.title': 'Kita merencanakan apa?',
   'assistant.empty.readOnly':
     'Kamu hanya bisa melihat perjalanan ini, jadi aku bisa menjawab pertanyaan tapi tidak bisa mengubah apa pun.',
+  'assistant.suggest.planTrip': '✨ Rencanakan seluruh perjalananku dari rekomendasi para pelancong',
   'assistant.suggest.planFirstDays': 'Rencanakan hari-hari pertama untukku',
   'assistant.suggest.mustSee': 'Apa yang tidak boleh kulewatkan di sini?',
   'assistant.suggest.packingList': 'Buat daftar barang bawaan untuk perjalanan ini',
